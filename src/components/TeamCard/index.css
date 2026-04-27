@@ -1,0 +1,55 @@
+li {
+  list-style: none;
+}
+
+@media screen and (max-width: 577px) {
+  .teamImageUrl-bgContainer {
+    background-color: #ffffff33;
+    height: 100px;
+    width: 200px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    margin: 10px;
+    gap: 30px;
+    padding: 10px;
+    border-radius: 10px;
+  }
+  .teamImageUrl {
+    height: 70px;
+    width: 70px;
+  }
+  .teamCard-heading {
+    color: #ffffff;
+    font-family: Bree serif;
+    font-size: 100%;
+  }
+}
+
+@media screen and (min-width: 577px) {
+  .teamImageUrl-bgContainer {
+    background-color: #ffffff33;
+    height: 200px;
+    width: 100%;
+    min-width: 300px;
+    max-width: 400px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    margin: 10px;
+    gap: 30px;
+    padding: 10px;
+    border-radius: 10px;
+  }
+  .teamImageUrl {
+    height: 150px;
+    width: 150px;
+  }
+  .teamCard-heading {
+    color: #ffffff;
+    font-family: Bree serif;
+    font-size: 30px;
+  }
+}

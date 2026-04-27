@@ -1,0 +1,71 @@
+.ipl-image-heading {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+}
+.iplTeamList-conatainer {
+  display: flex;
+  flex-direction: row;
+  justify-content: flex-start;
+  align-items: center;
+  padding-left: 10%;
+  flex-wrap: wrap;
+}
+
+@media screen and (max-width: 577px) {
+  .cricketTeam-backgroundImage {
+    background-image: url('https://assets.ccbp.in/frontend/react-js/ipl-dashboard-sm-bg.png');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    width: 100%;
+    min-height: 100vh;
+    border: 5px solid #f26d22;
+  }
+  .ipl-logoHeading {
+    font-size: 30px;
+    font-family: Bree Serif;
+    color: #ffffff;
+    padding-left: 10px;
+  }
+  .ipl-logImage {
+    height: 40px;
+    width: 40px;
+  }
+}
+
+@media screen and (min-width: 577px) {
+  .cricketTeam-backgroundImage {
+    background-image: url('https://assets.ccbp.in/frontend/react-js/ipl-dashboard-lg-bg.png');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    width: 100%;
+    min-height: 100vh;
+    border: 5px solid #f26d22;
+  }
+  .ipl-logoHeading {
+    font-size: 60px;
+    font-family: Bree Serif;
+    color: #ffffff;
+    padding-left: 10px;
+  }
+  .ipl-logImage {
+    height: 70px;
+    width: 70px;
+  }
+  .iplTeamList-conatainer {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+  }
+}
+.loader-home {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+}

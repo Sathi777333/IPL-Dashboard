@@ -1,0 +1,66 @@
+@media screen and (min-width: 577px) {
+  .competingTeamLogo-container {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    align-items: center;
+    font-family: Bree serif;
+    color: #ffffff;
+    background-color: #1e293b;
+    margin: 20px;
+    padding: 10px;
+    border-radius: 10px;
+  }
+  .competingTeam-rightAlign {
+    text-align: right;
+  }
+  .competingTeam {
+    font-size: 30px;
+  }
+  .date {
+    font-size: 30px;
+  }
+  .second-level-heading {
+    font-size: 20px;
+  }
+  .competingTeamLogo {
+    height: 2000px;
+    width: 600px;
+    padding-right: 60px;
+  }
+}
+@media screen and (max-width: 577px) {
+  .competingTeamLogo-container {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    align-items: center;
+    font-family: Bree serif;
+    color: #ffffff;
+    background-color: #1e293b;
+    flex-shrink: 1;
+    height: auto;
+    margin: 20px;
+    padding: 10px;
+    border-radius: 10px;
+  }
+  .competingTeam-rightAlign {
+    text-align: right;
+  }
+  .competingTeam {
+    font-size: 10px;
+  }
+  .date {
+    font-size: 10px;
+  }
+  .second-level-heading {
+    font-size: 10px;
+  }
+  .secondInnings {
+    font-size: 10px;
+  }
+  .competingTeamLogo {
+    width: 20%;
+    height: auto;
+  }
+}

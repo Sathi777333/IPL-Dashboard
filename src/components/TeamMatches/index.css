@@ -1,0 +1,55 @@
+.matchCardList {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.kkr {
+  background-image: radial-gradient(#1e293b, #13418b);
+}
+.mi {
+  background-image: radial-gradient(#13418b, #4f5db0);
+}
+.rcb {
+  background-image: radial-gradient(#a4261d, #d91c1f);
+}
+.csk {
+  background-image: radial-gradient(#f7db00, #f26d22);
+}
+.rr {
+  background-image: radial-gradient(#13418b, #5755a7);
+}
+.kxp {
+  background-image: radial-gradient(#d91c1f, #a4261d);
+}
+.sh {
+  background-image: radial-gradient(#d91c1f, #f26d22);
+}
+.dc {
+  background-image: radial-gradient(#13418b, #4f5db0);
+}
+@media screen and (max-width: 577px) {
+  .teamBannerUrl-images {
+    height: 200px;
+    width: 100%;
+    padding: 20px;
+  }
+}
+
+@media screen and (min-width: 577px) {
+  .teamBannerUrl-images {
+    height: 400px;
+    width: 100%;
+    padding: 20px;
+  }
+}
+.loader-team {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  margin-top: 100px;
+}
