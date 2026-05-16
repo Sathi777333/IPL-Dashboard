@@ -1,7 +1,9 @@
 import {Component} from 'react'
 import Loader from 'react-loader-spinner'
+import Cookies from 'js-cookie'
 import LatestMatch from '../LatestMatch'
 import MatchCard from '../MatchCard'
+import AppList from '../AppList'
 import './index.css'
 
 class TeamMatches extends Component {
@@ -14,6 +16,12 @@ class TeamMatches extends Component {
 
   componentDidMount() {
     this.teamMatchesList()
+  }
+
+  backToHomeScreen = () => {
+    const {history} = this.props
+    Cookies.remove('jwt_token')
+    history.replace('/')
   }
 
   teamMatchesList = async () => {
@@ -58,6 +66,9 @@ class TeamMatches extends Component {
     const {teamBannerUrl, latestMatchDetails, matchCardList} = this.state
     return (
       <div className="team_banner_url_container">
+        <button type="button" onClick={this.backToHomeScreen}>
+          Back
+        </button>
         <img
           className="teamBannerUrl-images"
           src={teamBannerUrl}
@@ -101,7 +112,7 @@ class TeamMatches extends Component {
   }
 
   render() {
-    const {isLoading} = this.state
+    const {isLoading, matchCardList} = this.state
     return (
       <div className={this.switchCaseofColor()}>
         {isLoading ? (
@@ -111,6 +122,8 @@ class TeamMatches extends Component {
         ) : (
           this.renderLoading()
         )}
+
+        {!isLoading && <AppList matchData={matchCardList} />}
       </div>
     )
   }
